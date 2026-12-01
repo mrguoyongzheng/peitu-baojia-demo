@@ -5,7 +5,7 @@
 </style></head><body><header><span class="brand"><span class="mark">配</span>配图报价</span><small>本机处理 · 5 行试用版</small></header>
 <main><h1>把商品图片配进报价单</h1><p class="muted">选一张货号表和一批图片，核对后生成可以发给客户的 PDF。</p>
 <section class="section"><div class="topline"><h2>导入商品</h2><button id="demo">载入演示</button></div>
-<div class="actions"><label class="btn primary">选择货号表<input class="file" id="sheet" type="file" accept=".xlsx,.csv"></label><label class="btn">添加商品图片<input class="file" id="images" multiple type="file" accept="image/jpeg,image/png,image/webp"></label><button id="template">下载表格模板</button></div>
+<div class="actions"><label class="btn primary">选择货号表<input class="file" id="sheet" type="file" accept=".xlsx,.csv"></label><label class="btn">添加商品图片<input class="file" id="images" multiple type="file" accept="image/jpeg,image/png,image/webp"></label><button id="template">下载表格模板</button><a class="btn" href="https://mrguoyongzheng.github.io/peitu-baojia-demo/sample-kit.zip" download>下载练习包（含离线试用）</a></div>
 <small>支持首个工作表的 XLSX、UTF-8 CSV，以及 JPG、PNG、WebP。表头放在第一行。每份最多 5 行商品。</small><div id="map" hidden></div><div id="message" role="status"></div></section>
 <section class="section"><div class="topline"><h2>配图核对</h2><label><input type="checkbox" id="only"> 只看待处理</label></div><div id="summary" class="summary muted"></div><div id="list"></div></section>
 <section class="section"><h2>客户报价单</h2><div class="controls"><label>抬头 <input id="heading" type="text" maxlength="80" placeholder="例如：春季产品报价单"></label><button class="primary" id="print" disabled>打印 / 存为 PDF</button></div><small>单价以人民币展示。在打印窗口选择“另存为 PDF”，关闭页眉和页脚。</small></section>
