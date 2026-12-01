@@ -190,6 +190,7 @@ byId('print').onclick=async()=>{
   catch{info('图片未能读取，请重新导入后导出。');}
 };
 render();
+if (new URLSearchParams(location.search).get('demo') === '1') byId('demo').click();
 </script><!-- SheetJS Community Edition 0.20.3
                                  Apache License
                            Version 2.0, January 2004
